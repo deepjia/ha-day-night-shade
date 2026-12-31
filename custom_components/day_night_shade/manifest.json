@@ -8,5 +8,5 @@
   "integration_type": "device",
   "iot_class": "calculated",
   "issue_tracker": "https://github.com/deepjia/ha-day-night-shade/issues",
-  "version": "1.0.0"
+  "version": "1.1.0"
 }

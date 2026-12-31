@@ -3,8 +3,8 @@
 from math import isfinite
 
 MODES = {
-    "en": ("Night", "Half and half", "Day", "Vent", "Fully open", "Custom"),
-    "zh": ("夜帘", "半日半夜", "日帘", "通风", "全开", "自定义"),
+    "en": ("Night", "Mixed", "Day", "Partial", "Fully open", "Custom"),
+    "zh": ("夜帘", "混合", "日帘", "半开", "全开", "自定义"),
 }
 
 
@@ -37,17 +37,17 @@ def plan(current, opening, shade):
     return moves
 
 
-def preset(index, vent):
-    return ((0, 100), (0, 50), (0, 0), (vent, 0), (100, None))[index]
+def preset(index, vent, mixed=50):
+    return ((0, 100), (0, mixed), (0, 0), (vent, 0), (100, None))[index]
 
 
-def mode(opening, shade, vent):
+def mode(opening, shade, vent, mixed=50):
     if opening >= 98:
         return 4
     if abs(opening - vent) <= 2 and shade <= 2:
         return 3
     if opening <= 2:
-        for index, target in enumerate((100, 50, 0)):
+        for index, target in enumerate((100, mixed, 0)):
             if abs(shade - target) <= 2:
                 return index
     return 5

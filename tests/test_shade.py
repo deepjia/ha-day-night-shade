@@ -110,3 +110,22 @@ class Commands(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(self.c.shade, 50)
         with self.assertRaises(RuntimeError):
             await self.c.calibrate(0)
+
+
+class AdjustablePresets(unittest.TestCase):
+    def test_independent_targets_and_recognition(self):
+        for mixed in range(5, 96):
+            for partial in (5, 50, 74, 95):
+                self.assertEqual(model.preset(1, partial, mixed), (0, mixed))
+                self.assertEqual(model.preset(3, partial, mixed), (partial, 0))
+                for idx in range(5):
+                    pos, shade = model.preset(idx, partial, mixed)
+                    self.assertEqual(model.mode(pos, shade, partial, mixed), idx)
+        self.assertEqual(model.mode(0, 50, 74, 65), 5)
+        self.assertEqual(model.mode(0, 63, 74, 65), 1)
+        self.assertEqual(model.mode(73, 1, 74, 65), 3)
+
+    def test_upgrade(self):
+        self.assertEqual(model.preset(1, 61), (0, 50))
+        self.assertEqual(model.preset(3, 61), (61, 0))
+        self.assertEqual(model.MODES["zh"][:5], ("夜帘", "混合", "日帘", "半开", "全开"))

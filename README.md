@@ -8,10 +8,10 @@ Combine two independently positioned rails into one Home Assistant device. The c
 
 <p align="center">
   <img src="docs/images/tilt.jpg" width="360" alt="Native Home Assistant cover dialog with tilt at 50%" />
-  <img src="docs/images/presets.jpg" width="314" alt="Preset menu with Half and half selected" />
+  <img src="docs/images/presets.jpg" width="314" alt="Earlier preset menu with Half and half selected" />
 </p>
 
-The window is fully covered. The 50% tilt means equal parts day and night fabric. Choose **Half and half** to return to this position.
+The window is fully covered. The 50% tilt means equal parts day and night fabric. The **Mixed** preset defaults to this ratio. The menu shown is from v1.0.
 
 ## Before you install
 
@@ -21,8 +21,12 @@ Use only with a day fabric above a night fabric and **hardware that prevents the
 
 1. In HACS → Custom repositories (or Marketplace → Add by URL), add https://github.com/deepjia/ha-day-night-shade as **Integration** and download. Alternatively copy custom_components/day_night_shade into /config/custom_components/. Requires Home Assistant Core 2026.12.0 or later.
 2. Restart Home Assistant. Open Settings → Devices & services → Add integration → Day Night Shade.
-3. Select the divider first and the bottom rail second. Invert each axis only if that rail reports 100 at the sill. Select memory if the divider lacks reliable feedback. Set the vent opening and preset language. Setup sends no motion commands.
+3. Select the divider first and the bottom rail second. Invert each axis only if that rail reports 100 at the sill. Select memory if the divider lacks reliable feedback. Set the Mixed shade percentage, Partial opening percentage and preset language. Setup sends no motion commands.
 4. Check both values before operating. Use Configure to change the source IDs after a rename. Avoid controlling the two source covers as a group with the virtual cover.
+
+## Upgrading from 1.0
+
+**Half and half** becomes **Mixed** and **Vent** becomes **Partial**. Update option strings in automations. Your previous opening is preserved. Configure both percentages independently from 5 to 95. [Curtain Control Card 1.1+](https://github.com/deepjia/curtain-control-card) reads both targets from the mode selector.
 
 ## Controls
 
@@ -30,8 +34,8 @@ Use only with a day fabric above a night fabric and **hardware that prevents the
 | --- | --- |
 | Position | 0 covers the window, 100 exposes all glass |
 | Tilt | 0 is day, 50 is half and half, 100 is night within the covered portion |
-| Night / Half and half / Day | Cover the glass and set tilt to 100 / 50 / 0 |
-| Vent | Day fabric with a configurable opening (default 74%) |
+| Night / Mixed / Day | Cover the glass and set tilt to 100 / configured ratio (default 50) / 0 |
+| Partial | Day fabric with a configurable opening (default 74%) |
 | Fully open | Raise both rails and remember the mix |
 | Custom | Status outside preset tolerances. Selecting it has no effect |
 

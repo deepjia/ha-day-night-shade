@@ -19,6 +19,10 @@ def schema(values, initial):
         fields[vol.Required(key, **({"default": values[key]} if key in values else {}))] = cover
     for key in ("invert_middle", "invert_bottom", "memory"):
         fields[vol.Required(key, default=values.get(key, False))] = bool
+    fields[vol.Required("mixed", default=values.get("mixed", 50))] = vol.All(
+        vol.Coerce(int), vol.Range(min=5, max=95)
+    )
+    # Retain the original storage key for existing installations.
     fields[vol.Required("vent", default=values.get("vent", 74))] = vol.All(
         vol.Coerce(int), vol.Range(min=5, max=95)
     )

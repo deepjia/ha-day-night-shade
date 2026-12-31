@@ -11,7 +11,8 @@
           "invert_middle": "Middle rail reports 100% at the bottom",
           "invert_bottom": "Bottom rail reports 100% at the bottom",
           "memory": "Remember shade ratio instead of reading the middle rail",
-          "vent": "Vent opening (5–95%)",
+          "mixed": "Mixed shade percentage (5–95%)",
+          "vent": "Partial opening percentage (5–95%)",
           "language": "Preset values (en English, zh Chinese)"
         }
       }
@@ -35,7 +36,8 @@
           "invert_middle": "Middle rail reports 100% at the bottom",
           "invert_bottom": "Bottom rail reports 100% at the bottom",
           "memory": "Remember shade ratio instead of reading the middle rail",
-          "vent": "Vent opening (5–95%)",
+          "mixed": "Mixed shade percentage (5–95%)",
+          "vent": "Partial opening percentage (5–95%)",
           "language": "Preset values (en English, zh Chinese)"
         }
       }
