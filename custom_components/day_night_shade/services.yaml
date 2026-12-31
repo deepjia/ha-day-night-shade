@@ -1,0 +1,14 @@
+calibrate:
+  target:
+    entity:
+      domain: cover
+      integration: day_night_shade
+  fields:
+    shade:
+      required: true
+      selector:
+        number:
+          min: 0
+          max: 100
+          step: 1
+          unit_of_measurement: "%"

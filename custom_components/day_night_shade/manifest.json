@@ -1,0 +1,12 @@
+{
+  "domain": "day_night_shade",
+  "name": "Day Night Shade",
+  "codeowners": ["@deepjia"],
+  "config_flow": true,
+  "dependencies": ["cover"],
+  "documentation": "https://github.com/deepjia/ha-day-night-shade",
+  "integration_type": "device",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/deepjia/ha-day-night-shade/issues",
+  "version": "1.0.0"
+}
