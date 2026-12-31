@@ -6,6 +6,13 @@
 
 [在 HACS 中打开](https://my.home-assistant.io/redirect/hacs_repository/?owner=deepjia&repository=ha-day-night-shade&category=integration) · [添加集成](https://my.home-assistant.io/redirect/config_flow_start/?domain=day_night_shade)
 
+<p align="center">
+  <img src="docs/images/tilt.jpg" width="360" alt="HA 原生窗帘详情，倾斜位置为 50%" />
+  <img src="docs/images/presets.jpg" width="314" alt="模式菜单展开，当前选中半日半夜" />
+</p>
+
+图中的「已关闭 · 50%」表示窗帘盖住了整扇窗，日帘和夜帘各占一半。选择「半日半夜」即可回到这个位置。
+
 ## 适用条件
 
 适用于上日帘、下夜帘且**硬件能自行防止两杆越位**的设备。两杆都要支持按整窗高度设置绝对位置，底杆还要回报当前位置。集成按顺序发送命令，不等待第一根横梁走完。请勿用于两幅独立窗帘或依赖软件防碰撞的设备。移动前请检查窗把手等障碍物。

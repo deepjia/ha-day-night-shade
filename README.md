@@ -6,6 +6,13 @@ Combine two independently positioned rails into one Home Assistant device. The c
 
 [Open in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=deepjia&repository=ha-day-night-shade&category=integration) · [Add integration](https://my.home-assistant.io/redirect/config_flow_start/?domain=day_night_shade)
 
+<p align="center">
+  <img src="docs/images/tilt.jpg" width="360" alt="Native Home Assistant cover dialog with tilt at 50%" />
+  <img src="docs/images/presets.jpg" width="314" alt="Preset menu with Half and half selected" />
+</p>
+
+The window is fully covered. The 50% tilt means equal parts day and night fabric. Choose **Half and half** to return to this position.
+
 ## Before you install
 
 Use only with a day fabric above a night fabric and **hardware that prevents the rails from crossing**. Both rails must accept cover.set_cover_position over the full window height. The bottom rail must report current_position. Commands are ordered but do not wait for the first motor to finish. Do not pair independent blinds or rails that require software collision protection. Check clearance before moving the shade.
