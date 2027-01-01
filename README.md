@@ -7,11 +7,11 @@ Combine two independently positioned rails into one Home Assistant device. The c
 [Open in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=deepjia&repository=ha-day-night-shade&category=integration) · [Add integration](https://my.home-assistant.io/redirect/config_flow_start/?domain=day_night_shade)
 
 <p align="center">
-  <img src="docs/images/tilt.jpg" width="360" alt="Native Home Assistant cover dialog with tilt at 50%" />
-  <img src="docs/images/presets.jpg" width="314" alt="Earlier preset menu with Half and half selected" />
+  <img src="docs/images/tilt.jpg" width="360" alt="Native Home Assistant cover dialog with tilt at 100%" />
+  <img src="docs/images/presets.jpg" width="315" alt="Preset selector with Night selected" />
 </p>
 
-The window is fully covered. The 50% tilt means equal parts day and night fabric. The **Mixed** preset defaults to this ratio. The menu shown is from v1.0.
+The bottom rail is closed. At 100% tilt, the night fabric covers the entire window. **Custom** indicates a position outside the five presets.
 
 ## Before you install
 

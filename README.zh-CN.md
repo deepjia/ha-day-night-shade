@@ -7,11 +7,11 @@
 [在 HACS 中打开](https://my.home-assistant.io/redirect/hacs_repository/?owner=deepjia&repository=ha-day-night-shade&category=integration) · [添加集成](https://my.home-assistant.io/redirect/config_flow_start/?domain=day_night_shade)
 
 <p align="center">
-  <img src="docs/images/tilt.jpg" width="360" alt="HA 原生窗帘详情，倾斜位置为 50%" />
-  <img src="docs/images/presets.jpg" width="314" alt="模式菜单展开，旧版「半日半夜」现名「混合」" />
+  <img src="docs/images/tilt.jpg" width="360" alt="HA 原生窗帘详情，倾斜位置为 100%" />
+  <img src="docs/images/presets.jpg" width="315" alt="模式菜单展开，当前选中夜帘" />
 </p>
 
-图中的「已关闭 · 50%」表示窗帘盖住了整扇窗，日帘和夜帘各占一半。「混合」默认使用这个比例。图中为旧版菜单。
+图中底杆已关闭，倾斜度 100% 表示整扇窗都由夜帘覆盖。「自定义」表示当前位置不符合五个预设中的任何一个。
 
 ## 适用条件
 
